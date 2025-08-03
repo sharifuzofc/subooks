@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SU Books</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <div class="logo">📚 SU Books</div>
+    <input type="text" id="searchInput" placeholder="Search books..." />
+    <div class="header-buttons">
+      <button id="signInBtn">Sign In</button>
+      <button id="signUpBtn">Sign Up</button>
+      <button id="cartBtn">🛒 <span id="cartCount">0</span></button>
+    </div>
+  </header>
+
+  <main>
+    <div id="bookList" class="book-list"></div>
+  </main>
+
+  <div id="productModal" class="modal hidden">
+    <div class="modal-content">
+      <span class="close-btn" onclick="closeModal('productModal')">&times;</span>
+      <img id="modalImage" src="" alt="Book Image" style="max-width: 100%; height: auto;" />
+      <h2 id="modalTitle"></h2>
+      <p id="modalDescription"></p>
+      <p id="modalPrice"></p>
+      <button id="addToCartBtn">Add to Cart</button>
+    </div>
+  </div>
+
+  <div id="cartModal" class="modal hidden">
+    <div class="modal-content">
+      <span class="close-btn" onclick="closeModal('cartModal')">&times;</span>
+      <h2>Your Cart</h2>
+      <ul id="cartItems"></ul>
+      <p>Total: ৳<span id="totalPrice">0.00</span></p>
+      <button id="checkoutBtn">Checkout</button>
+    </div>
+  </div>
+
+  <div id="signInModal" class="modal hidden">
+    <div class="modal-content">
+      <span class="close-btn" onclick="closeModal('signInModal')">&times;</span>
+      <h2>Sign In</h2>
+      <input type="email" placeholder="Email" />
+      <input type="password" placeholder="Password" />
+      <button>Login</button>
+    </div>
+  </div>
+
+  <div id="signUpModal" class="modal hidden">
+    <div class="modal-content">
+      <span class="close-btn" onclick="closeModal('signUpModal')">&times;</span>
+      <h2>Sign Up</h2>
+      <input type="text" placeholder="Full Name" />
+      <input type="email" placeholder="Email" />
+      <input type="password" placeholder="Password" />
+      <button>Register</button>
+    </div>
+  </div>
+
+  <script src="product-data.js"></script>
+  <script src="script.js"></script>
+
+
+
+
+  <footer>
+  <div class="footer-container">
+    <p>&copy; 2025 Sonargaon University Books. All rights reserved.</p>
+    <p>Developed by <a href="https://github.com/sharifuzofc" target="_blank" rel="noopener noreferrer">Sharifuzzaman</a></p>
+  </div>
+</footer>
+
+
+
+</body>
+</html>
